@@ -1,0 +1,4 @@
+Haozi Money Helper v32.12.4 (Build 3494) — Adversarial Red-Team Hardened Release
+Strategy SSOT: v32.6.0-ssot (hash 4f0c98f754652026)
+Fixes: iOS /api/leaders/today qs scope fix, data_storage_settings.html WKWebView iframe parent.fetch proxy & Light-theme support, Win live-vs-strategy De-AI copy cleanup, plus all v32.12.3 920-bar LAN sync & UI fixes
+Built At: 2026-12-29T09:40:58+0000

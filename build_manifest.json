@@ -1,0 +1,366 @@
+{
+  "version": "32.12.4",
+  "build": 3494,
+  "strategy_spec_version": "v32.6.0-ssot",
+  "strategy_spec_hash": "4f0c98f754652026",
+  "generated_at": "2026-12-29T09:40:58+0000",
+  "file_count": 89,
+  "files": {
+    ".github/workflows/build-ios-ipa.yml": {
+      "sha256": "8486e73008a81a715eeb27e24ff5bc8aa0c1b4e6119c048bb7fa37acab54c067",
+      "bytes": 7170
+    },
+    ".github/workflows/ios-ci.yml": {
+      "sha256": "133142194e57283c62325e98808332c216bbc82da0c7c687a25a0541fb7466f2",
+      "bytes": 1866
+    },
+    "BUILD_INFO.txt": {
+      "sha256": "511dae740f0f158ca1761e6945b33c2671ae6ecbf45e565ef82647bd59cb7fe8",
+      "bytes": 387
+    },
+    "DESIGN.md": {
+      "sha256": "bd874d106ec7354f9340367502e0fe1010943931ff7a45dbc25e6f0be5eba2cd",
+      "bytes": 5826
+    },
+    "HaoziMoneyHelper/ARCHITECTURE_AND_TROUBLESHOOTING.md": {
+      "sha256": "1abec7eff2e280ef2e5e5b0287e9ef90362f7bf3ca43f8cc2ccb567ed3bdae58",
+      "bytes": 24052
+    },
+    "HaoziMoneyHelper/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png": {
+      "sha256": "b3fb31a5c0b2a3e0db33d6da7b971323149cc172dca8bf1470f12f34d0b76a78",
+      "bytes": 257338
+    },
+    "HaoziMoneyHelper/Assets.xcassets/AppIcon.appiconset/AppIcon-Dark-1024.png": {
+      "sha256": "f59e76869cea8008dec29a8bf3a267a2db5c6dd36e05ccf5614ef18bc46c5519",
+      "bytes": 289240
+    },
+    "HaoziMoneyHelper/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "sha256": "cc95505c34563cdc8890ca14e86cb2fef753cfc91356c020f8c9d5f983b40311",
+      "bytes": 459
+    },
+    "HaoziMoneyHelper/Assets.xcassets/AppIconDark.appiconset/AppIcon-Dark-1024.png": {
+      "sha256": "f59e76869cea8008dec29a8bf3a267a2db5c6dd36e05ccf5614ef18bc46c5519",
+      "bytes": 289240
+    },
+    "HaoziMoneyHelper/Assets.xcassets/AppIconDark.appiconset/Contents.json": {
+      "sha256": "978a3c547a952833525d358c0ef1880eb310cbf61378b0e5564396f6ba0738a6",
+      "bytes": 213
+    },
+    "HaoziMoneyHelper/Assets.xcassets/AppIconLight.appiconset/AppIcon-Light-1024.png": {
+      "sha256": "b3fb31a5c0b2a3e0db33d6da7b971323149cc172dca8bf1470f12f34d0b76a78",
+      "bytes": 257338
+    },
+    "HaoziMoneyHelper/Assets.xcassets/AppIconLight.appiconset/Contents.json": {
+      "sha256": "ca7b3f42fd97c3ecae3854517268fb2e094c1bdc5835d0ec76de26ce8657739c",
+      "bytes": 214
+    },
+    "HaoziMoneyHelper/Assets.xcassets/Contents.json": {
+      "sha256": "f5fb0e1f3a8142892ed092efb5955c1c2cc537003a89ad7bbdb9dade7fe8985f",
+      "bytes": 60
+    },
+    "HaoziMoneyHelper/Assets.xcassets/LaunchBg.colorset/Contents.json": {
+      "sha256": "7cf8f299dd9af3f909a2aa73ccfe3f012125269e37ec4291d454a060ddfa83ba",
+      "bytes": 672
+    },
+    "HaoziMoneyHelper/HaoziMoneyHelper.entitlements": {
+      "sha256": "78ce7ea68749701dec59cb830bd48460b4d82ea0bd4602a10fd34e2d15a59547",
+      "bytes": 691
+    },
+    "HaoziMoneyHelper/Info.plist": {
+      "sha256": "8e2b9f6835b3eed3234a76f622e1b40ce60118d4bfd28e07bca7a83d9d7e40b9",
+      "bytes": 3343
+    },
+    "HaoziMoneyHelper/PrivacyInfo.xcprivacy": {
+      "sha256": "49e6fd9fa6b3a6b0829dc36a74a364c2eb632139b935c5fcbf288392c5a65855",
+      "bytes": 1236
+    },
+    "HaoziMoneyHelper/Sources/ContentView.swift": {
+      "sha256": "311d719106eff5cec5c6e91f9f7c327bd9f6f48024852b0e13db11ec2592c3cc",
+      "bytes": 54961
+    },
+    "HaoziMoneyHelper/Sources/HaoziActivityAttributes.swift": {
+      "sha256": "d3d61c7ec3c172ae4961f5b91009bad2f21ecfb62fe120efed5f1c0a95353239",
+      "bytes": 115194
+    },
+    "HaoziMoneyHelper/Sources/HaoziBridgeNetworking.swift": {
+      "sha256": "83f586ddeaefd42a0ab1bf78030b8e5f0e5c396931054a0031e7f2c0497a0035",
+      "bytes": 81578
+    },
+    "HaoziMoneyHelper/Sources/HaoziBridgeStorage.swift": {
+      "sha256": "46e03567bf22e0fd2b8aaeba9d6873db8a24cda8274f75ddf42d42fa510c2fe3",
+      "bytes": 44389
+    },
+    "HaoziMoneyHelper/Sources/HaoziEcosystemExtensions.swift": {
+      "sha256": "29386d5ac7837ed6be25210a833e9ae0257c7a2024a313098fe9eb1723830337",
+      "bytes": 76372
+    },
+    "HaoziMoneyHelper/Sources/HaoziMoneyHelperApp.swift": {
+      "sha256": "8713eb144bb12b9cd5883ee2e362c8ff0e75c34a9a38c903284a5d096c0f05aa",
+      "bytes": 61251
+    },
+    "HaoziMoneyHelper/Sources/HaoziNativeBridge.swift": {
+      "sha256": "f673218da07625e546d970b2cb89e3a8632e8fc580fa8f2a8a7a34e42fe81641",
+      "bytes": 97659
+    },
+    "HaoziMoneyHelper/Sources/HaoziWebView.swift": {
+      "sha256": "86c0650f9a2784cbbe6bfda81245d9420326cb9340882f53f8e9e611c396eeda",
+      "bytes": 39472
+    },
+    "HaoziMoneyHelper/Sources/ProjectionBroker.swift": {
+      "sha256": "bc1f5a59ebe944a02f6c9557d1f1ea946649f713d10f2d5e434f528b727403b0",
+      "bytes": 2825
+    },
+    "HaoziMoneyHelper/WebAssets/VERSION.json": {
+      "sha256": "a3d273bf5d0cdaad3e5707eefb3cc17c60713cb91a0557e051c962b4ec0cc67d",
+      "bytes": 278
+    },
+    "HaoziMoneyHelper/WebAssets/api_contract.json": {
+      "sha256": "ae2a3435eb811e62f4bb444e21d99989b98abf0d42c9cd8f95284201809f050e",
+      "bytes": 12939
+    },
+    "HaoziMoneyHelper/WebAssets/app_modules.js": {
+      "sha256": "09c952066dd302abe765c121cd5f05c3576559c64d79082175fbe0dca11c8200",
+      "bytes": 936792
+    },
+    "HaoziMoneyHelper/WebAssets/chroma.min.js": {
+      "sha256": "2005d36c11ed68b40a580e9d88e5f2dee012710b52bc2c3ce42a237e9f64c5ba",
+      "bytes": 52314
+    },
+    "HaoziMoneyHelper/WebAssets/cmdk_v28.js": {
+      "sha256": "f2ba0d06ecaa48e1292b7d8b1decfc21a498fb2d51801dd05ab8a3ec63ed65cb",
+      "bytes": 30604
+    },
+    "HaoziMoneyHelper/WebAssets/components_v28.css": {
+      "sha256": "e8bc4d2740a71c5f808589bd75b64b2a202a7e6f674e28acc6f13cf63ce39a53",
+      "bytes": 134819
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/config_schema.json": {
+      "sha256": "9b95d21178aa466103db9a22e7ffd346b6fd359e4ada1fbd7dfdac4a117b0243",
+      "bytes": 22324
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/contract.json": {
+      "sha256": "7e562b131c5321528e6ba95ebbe3c3ea17ce3d03a4176357e172fc1ccd2fd69f",
+      "bytes": 2281
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/contract_runtime.js": {
+      "sha256": "90aab358c4212a4cdbd0c3e10d37de235cf873128a80f0c487dc65d02d2f932a",
+      "bytes": 3491
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/contract_runtime.py": {
+      "sha256": "55af7e7970825b8e3469029b9b6aa2e7bd5df20fb18eb9794175cfd5507f1364",
+      "bytes": 5192
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/domains.json": {
+      "sha256": "7a70366edd49de87e4cc36524f4a73fc2e4e55c35177187e32d3d28d6ba170d4",
+      "bytes": 12637
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/maintenance.json": {
+      "sha256": "bad882b2b705e68ce305cf21802b7ec2e88379911edd344012aea5a94663839e",
+      "bytes": 2577
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/vectors.json": {
+      "sha256": "2db35e4e1f6dfd76e4b44b1105f7a85a5b58f490b4e8e8ce549a55d55c42ed09",
+      "bytes": 21178
+    },
+    "HaoziMoneyHelper/WebAssets/contracts/verify_contracts.py": {
+      "sha256": "d0c8cdfbf1dcf0a00a581aedd4584eebc4cc8044f8d991d6bb679af5633d0786",
+      "bytes": 4237
+    },
+    "HaoziMoneyHelper/WebAssets/custody_exit_engine.js": {
+      "sha256": "f6953302d7c14b7ada59f46483809a6bf9cc6fcf4cd97372840da995c14164ef",
+      "bytes": 50005
+    },
+    "HaoziMoneyHelper/WebAssets/data/phase2b_data_plane.js": {
+      "sha256": "003a221d154eb42e68b56181ee761f7feb72b129a7e63ef3a0457d2807ab3f71",
+      "bytes": 9544
+    },
+    "HaoziMoneyHelper/WebAssets/data/phase2c_storage_sync_ui.js": {
+      "sha256": "3b25751173b7d1f348c0a8561a2142c30e7af28b80f57be097224595bf570715",
+      "bytes": 7777
+    },
+    "HaoziMoneyHelper/WebAssets/data_storage_settings.html": {
+      "sha256": "056a162acba8feac6c7ee5a2f0dfa1a7f8019790252b226018fa413835849a77",
+      "bytes": 11457
+    },
+    "HaoziMoneyHelper/WebAssets/haozi_market_pulse.json": {
+      "sha256": "1d467a2693a0632ce36c5c4b45978f3e7d73843ac12976d15891a9b3cd562b54",
+      "bytes": 12073
+    },
+    "HaoziMoneyHelper/WebAssets/haozi_purify_enhance.css": {
+      "sha256": "246b7b27f5d0afd2dfa86e25d7870f8e33c079435d811b9ed23825dbe567bb09",
+      "bytes": 57829
+    },
+    "HaoziMoneyHelper/WebAssets/haozi_purify_enhance.js": {
+      "sha256": "04917b48d1ce9dfe5f9112a0326460ea14fee10ada1f032c00c29c69c6ba8c40",
+      "bytes": 134799
+    },
+    "HaoziMoneyHelper/WebAssets/haozi_v26_ui.css": {
+      "sha256": "55fb1925f94fdd08deed3bd5c3983f96396da714e703fef85eb41a0d5a8b4d0f",
+      "bytes": 30214
+    },
+    "HaoziMoneyHelper/WebAssets/haozi_v26_ui.js": {
+      "sha256": "5bbe5fd348f2d30d81c1415588b62a616295aa0e5946ade2927cd7167ca86237",
+      "bytes": 76266
+    },
+    "HaoziMoneyHelper/WebAssets/icon-dark.png": {
+      "sha256": "bfebaf5a98c27095ca70af8012a664281f2c1170209fd08dc74c54134e75bad4",
+      "bytes": 56928
+    },
+    "HaoziMoneyHelper/WebAssets/icon-light.png": {
+      "sha256": "3aa36d0cc8287743385f2e11da2444730e00ae4af532e9d7816af1fa226edb26",
+      "bytes": 48359
+    },
+    "HaoziMoneyHelper/WebAssets/icons_v29.js": {
+      "sha256": "72d41d6a7a65c4cdf202771e81b8c92b35f81c8d18db2835f57f9a4d60af0c24",
+      "bytes": 4402
+    },
+    "HaoziMoneyHelper/WebAssets/index.html": {
+      "sha256": "34449d3a3066c73c896185a4946ce2533a9bc3b6e4e4d4c7199331b7d7201d61",
+      "bytes": 5175
+    },
+    "HaoziMoneyHelper/WebAssets/ios_alphapurify.js": {
+      "sha256": "50b4aa17911ccef9dbd8627c15c813dd3fb48b88737fac068d2f0c66847de1ab",
+      "bytes": 14458
+    },
+    "HaoziMoneyHelper/WebAssets/ios_app.js": {
+      "sha256": "bf2c48172e041e0c0d0f347fa2c1bb6c033ef2e75d21029834262c13e1333c1e",
+      "bytes": 542795
+    },
+    "HaoziMoneyHelper/WebAssets/ios_astock_intel.js": {
+      "sha256": "de737f8b89ebb152744583cf95f203a45b54aab3dc8391b694f12637d084112a",
+      "bytes": 9661
+    },
+    "HaoziMoneyHelper/WebAssets/ios_bridge.js": {
+      "sha256": "18b15586a11b9a2c65b9bfaec8e7655ee188dba529a206407103129f0511f682",
+      "bytes": 27695
+    },
+    "HaoziMoneyHelper/WebAssets/ios_diag_ring.js": {
+      "sha256": "700fa1bbb0c26d36f4b01e9d395a150a16a3f7943fa167dff7391579ffba447e",
+      "bytes": 6080
+    },
+    "HaoziMoneyHelper/WebAssets/ios_engine.js": {
+      "sha256": "9cd0fd87776bebe9b45d5bada8b2d18e5588988fad7a75d80280adb387ce7d23",
+      "bytes": 993487
+    },
+    "HaoziMoneyHelper/WebAssets/ios_glass.css": {
+      "sha256": "c87c05ab3a5392a4e3cfb606c8cdbef449b496bfd9b214fce9b2b0aba1304cd2",
+      "bytes": 447983
+    },
+    "HaoziMoneyHelper/WebAssets/ios_lan_autosync.js": {
+      "sha256": "84b56f8415f39cc3a6d1f6b0c2682beb14ec86f481a4799d3a301cd6d77432ae",
+      "bytes": 96752
+    },
+    "HaoziMoneyHelper/WebAssets/ios_modules.js": {
+      "sha256": "9447c3bd9190290e7b72eff6b7980bfc93a19d5dd75f3e62be28d0ba6e6d63a2",
+      "bytes": 635549
+    },
+    "HaoziMoneyHelper/WebAssets/ios_portfolio_kit.js": {
+      "sha256": "616499d96d7dbc7961cba5d5df2a6a858d3426c3102f103c5fd7332f1a546b2f",
+      "bytes": 44333
+    },
+    "HaoziMoneyHelper/WebAssets/ios_quant.js": {
+      "sha256": "c891260b2800bf55ab792850573460b7ef70db197602557d4ad5774f9515b6ea",
+      "bytes": 564433
+    },
+    "HaoziMoneyHelper/WebAssets/ios_quant_worker.js": {
+      "sha256": "9c3c50ef191cc2ac46b4f69b71000a708f8d0b9dfda4813b50a1f00a856eb050",
+      "bytes": 16713
+    },
+    "HaoziMoneyHelper/WebAssets/ios_quote_hub.js": {
+      "sha256": "9259af79716361e10e70e59d386b0effb45386f6d2a3faf21ff6ddf6fc607985",
+      "bytes": 119014
+    },
+    "HaoziMoneyHelper/WebAssets/ios_style.css": {
+      "sha256": "a686d59c6fc51a9b4f105553c4c68ba517d68a7c1d4ba05d89e5953482d9e4c9",
+      "bytes": 1768
+    },
+    "HaoziMoneyHelper/WebAssets/ios_sync_kit.js": {
+      "sha256": "587a95512b592f40c8ca24838cd5dfbeba92149436e7b78c2e77dc78eb60f707",
+      "bytes": 74600
+    },
+    "HaoziMoneyHelper/WebAssets/ios_theme_v114.css": {
+      "sha256": "257902dd7f1e45af72bf5df272f67186a90ed2812fe0a7663c4813677b480dbb",
+      "bytes": 143753
+    },
+    "HaoziMoneyHelper/WebAssets/ios_v15_ui.js": {
+      "sha256": "d51a2860e55390b6e2347a2e4780e68bec6988484dbe66445ba532de7352c277",
+      "bytes": 504948
+    },
+    "HaoziMoneyHelper/WebAssets/ios_v26_decision.js": {
+      "sha256": "a981a8d672bf29baa34177a369becd854307f8a0fc6f61eee3718f5eea5b7fe9",
+      "bytes": 14988
+    },
+    "HaoziMoneyHelper/WebAssets/leaders_v325.js": {
+      "sha256": "9260ef8a20f528c0401a99ca2b5c874c177cf61882624335061a30a27e16901e",
+      "bytes": 45564
+    },
+    "HaoziMoneyHelper/WebAssets/quant_golden_cases.json": {
+      "sha256": "faffac84ccd1d1ead37795ac44fafa7dc594e3170c953e5eae64f1ddf226545b",
+      "bytes": 129090
+    },
+    "HaoziMoneyHelper/WebAssets/sources_manifest.json": {
+      "sha256": "3969613e579db2f201e5a3de5716feb03c8acfa775955c10587c127ae7c6942e",
+      "bytes": 6315
+    },
+    "HaoziMoneyHelper/WebAssets/strategy_spec.js": {
+      "sha256": "38bac5cfa406959898c7d142cad5d7d14f0bcb2615a16826e66157d0aaa55296",
+      "bytes": 1515
+    },
+    "HaoziMoneyHelper/WebAssets/strategy_spec.json": {
+      "sha256": "0f95d9f2a07705178235a044b2b86f3be99b9ecb2126fb464b3c3ed7e94a7fab",
+      "bytes": 1024
+    },
+    "HaoziMoneyHelper/WebAssets/theme_chroma_v28.js": {
+      "sha256": "f56846bfe4e62cfd5d37214a1f0429eb6fc39dce8c58a72f6019f771b6a57d27",
+      "bytes": 36709
+    },
+    "HaoziMoneyHelper/WebAssets/tokens_v28.css": {
+      "sha256": "f39bb30c0a3d1ab88f35e6e07a7234ea1e47ce1983572d4092db41b863e585c9",
+      "bytes": 13724
+    },
+    "HaoziMoneyHelper/WebAssets/vendor/echarts.min.js": {
+      "sha256": "e84270bd0cd5bdf60fefc26d00c2a391cb2e81f4d26a7a9ee16185a54773a3cf",
+      "bytes": 1030855
+    },
+    "HaoziMoneyHelper/WebAssets/version_ssot.js": {
+      "sha256": "8f36797b6c425ae04a307534b41dc48f1e922f2d30468c4345438a229397aff5",
+      "bytes": 1765
+    },
+    "HaoziMoneyHelper.xcodeproj/project.pbxproj": {
+      "sha256": "f07c67a4ca90cb53d7ad7847dfd3f32d0018ed17b5f6cfbd44c316e2a0adb736",
+      "bytes": 19858
+    },
+    "HaoziMoneyHelper.xcodeproj/xcshareddata/xcschemes/HaoziMoneyHelper.xcscheme": {
+      "sha256": "caa5d582e3c9f1d3d58da65c5d84bf9856ab06c4bc8433fa039e0aada0c593ab",
+      "bytes": 2880
+    },
+    "HaoziWidgetExtension/HaoziWidgetExtension.entitlements": {
+      "sha256": "78ce7ea68749701dec59cb830bd48460b4d82ea0bd4602a10fd34e2d15a59547",
+      "bytes": 691
+    },
+    "HaoziWidgetExtension/HaoziWidgets.swift": {
+      "sha256": "0507b4d2de740b1ee1a62f8286cdd67ed639d877afd103a402255aaf762ecea2",
+      "bytes": 109848
+    },
+    "HaoziWidgetExtension/Info.plist": {
+      "sha256": "fc0cf288f31bb1ba4e89e0633c693640c32490dacf47091f0a1d99c1a6f54488",
+      "bytes": 933
+    },
+    "VERSION.json": {
+      "sha256": "a3d273bf5d0cdaad3e5707eefb3cc17c60713cb91a0557e051c962b4ec0cc67d",
+      "bytes": 278
+    },
+    "scripts/p12_profile_tool.py": {
+      "sha256": "88e752fe4fa460963627e19103f5fe79e82d73d7ad056d7cb53565244ae3f90e",
+      "bytes": 9351
+    },
+    "scripts/sign_ipa_p12.sh": {
+      "sha256": "cb01c7b5fc75c564396e66fedaec74f6cb30bcccb6d3f59ae61f4fa9806afeb4",
+      "bytes": 7222
+    },
+    "安装与编译指南_iOS.md": {
+      "sha256": "ce193393f556f3b6ef79532f061d63fda254d057281addd8a9eb8fb4618d92dd",
+      "bytes": 12251
+    }
+  }
+}
